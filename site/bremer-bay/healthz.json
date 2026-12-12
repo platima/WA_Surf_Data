@@ -1,1 +1,1 @@
-{"ok":false,"last_attempt":"2026-12-12T12:01:50.007973+08:00","last_success":"2026-12-12T11:36:09.012608+08:00","error":"DoT chart BBO_POLD.GIF returned HTTP 404 (the DoT page links to a missing file)","error_kind":"source","etags":{"POLD":"\"639326712804211537\"","WAVE":"\"639326718800053949\"","WDIR":"\"639326712807180300\""}}
+{"ok":true,"last_attempt":"2026-12-12T12:36:03.775125+08:00","last_success":"2026-12-12T12:36:03.775125+08:00","error":null,"error_kind":null,"etags":{"POLD":"\"639326748809079445\"","WAVE":"\"639326754800326696\"","WDIR":"\"639326748812674316\""}}
