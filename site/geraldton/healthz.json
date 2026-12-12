@@ -1,1 +1,1 @@
-{"ok":false,"last_attempt":"2026-12-12T13:35:35.603751+08:00","last_success":"2026-12-12T13:00:51.432421+08:00","error":"DoT's page says this station's wave data is temporarily unavailable","error_kind":"source","etags":{"POLD":"\"639326769827098685\"","WAVE":"\"639326763825832731\"","WDIR":"\"639326766863632632\""}}
+{"ok":true,"last_attempt":"2026-12-12T13:59:39.300695+08:00","last_success":"2026-12-12T13:59:39.300695+08:00","error":null,"error_kind":null,"etags":{"POLD":"\"639326805826560325\"","WAVE":"\"639326799826274877\"","WDIR":"\"639326802875671228\""}}
