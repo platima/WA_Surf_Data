@@ -1,1 +1,1 @@
-{"ok":true,"last_attempt":"2026-12-15T09:33:01.812581+08:00","last_success":"2026-12-15T09:33:01.812581+08:00","error":null,"error_kind":null,"etags":{"POLD":"\"639329235850264599\"","WAVE":"\"639329238855719185\"","WDIR":"\"639329235853233255\""}}
+{"ok":false,"last_attempt":"2026-12-15T10:04:43.852483+08:00","last_success":"2026-12-15T09:33:01.812581+08:00","error":"DoT chart MDW_POLD.GIF returned HTTP 502","error_kind":"source","etags":{"POLD":"\"639329235850264599\"","WAVE":"\"639329238855719185\"","WDIR":"\"639329235853233255\""}}

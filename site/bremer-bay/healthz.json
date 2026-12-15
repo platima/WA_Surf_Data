@@ -1,1 +1,1 @@
-{"ok":true,"last_attempt":"2026-12-15T09:33:05.368093+08:00","last_success":"2026-12-15T09:33:05.368093+08:00","error":null,"error_kind":null,"etags":{"POLD":"\"639329232815677350\"","WAVE":"\"639329229808868645\"","WDIR":"\"639329232818646127\""}}
+{"ok":false,"last_attempt":"2026-12-15T10:05:13.685605+08:00","last_success":"2026-12-15T09:33:05.368093+08:00","error":"DoT station page returned HTTP 502","error_kind":"source","etags":{"POLD":"\"639329232815677350\"","WAVE":"\"639329229808868645\"","WDIR":"\"639329232818646127\""}}
