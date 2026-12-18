@@ -1,1 +1,1 @@
-{"ok":false,"last_attempt":"2026-12-19T03:01:32.053243+08:00","last_success":"2026-12-19T02:30:17.758343+08:00","error":"DoT station page returned HTTP 403","error_kind":"source","etags":{"POLD":"\"639332424692669103\"","WAVE":"\"639332433686220417\"","WDIR":"\"639332424699246475\""}}
+{"ok":true,"last_attempt":"2026-12-19T03:29:42.722571+08:00","last_success":"2026-12-19T03:29:42.722571+08:00","error":null,"error_kind":null,"etags":{"POLD":"\"639332460644197785\"","WAVE":"\"639332469638383255\"","WDIR":"\"639332460650135394\""}}
