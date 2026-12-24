@@ -1,1 +1,1 @@
-{"ok":false,"last_attempt":"2026-12-24T18:34:05.837080+08:00","last_success":"2026-12-24T17:59:43.324433+08:00","error":"DoT chart DWJ_WAVE.GIF returned HTTP 404 (the DoT page links to a missing file)","error_kind":"source","etags":{"POLD":"\"639337317646757076\"","WAVE":"\"639337311793640388\"","WDIR":"\"639337317649413366\""}}
+{"ok":true,"last_attempt":"2026-12-24T18:59:36.593971+08:00","last_success":"2026-12-24T18:59:36.593971+08:00","error":null,"error_kind":null,"etags":{"POLD":"\"639337353716304234\"","WAVE":"\"639337347716045326\"","WDIR":"\"639337353718647976\""}}
