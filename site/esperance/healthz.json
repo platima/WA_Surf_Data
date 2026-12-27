@@ -1,1 +1,1 @@
-{"ok":false,"last_attempt":"2026-12-27T19:04:41.369008+08:00","last_success":"2026-12-27T18:29:28.684027+08:00","error":"DoT chart DWE_POLD.GIF could not be fetched: The read operation timed out","error_kind":"source","etags":{"POLD":"\"639339912715813437\"","WAVE":"\"639339921713941873\"","WDIR":"\"639339912720657474\""}}
+{"ok":true,"last_attempt":"2026-12-27T19:29:59.658642+08:00","last_success":"2026-12-27T19:29:59.658642+08:00","error":null,"error_kind":null,"etags":{"POLD":"\"639339948718096781\"","WAVE":"\"639339957715220084\"","WDIR":"\"639339948722315650\""}}
